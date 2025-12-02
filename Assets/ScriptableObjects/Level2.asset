@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 49b851b16f6273349920a2054c25512d, type: 3}
+  m_Name: Level2
+  m_EditorClassIdentifier: 
+  checkpoints:
+  - 0
+  - 15
+  - 24
+  - 32
+  - 47
+  ButtonDatas:
+  - buttons:
+    - label: abs
+      insertText: abs(
+    - label: ^3
+      insertText: ^3
+    - label: cos
+      insertText: cos(
+    - label: sqrt
+      insertText: sqrt(
+  - buttons:
+    - label: exp
+      insertText: exp(
+    - label: ln
+      insertText: ln(
+    - label: ^2
+      insertText: ^2
+    - label: sqrt
+      insertText: sqrt(
+  - buttons:
+    - label: sin
+      insertText: sin(
+    - label: cos
+      insertText: cos(
+    - label: ^2
+      insertText: ^2
+    - label: "\u03C0"
+      insertText: "\u03C0"
+  - buttons:
+    - label: cos
+      insertText: cos(
+    - label: ^
+      insertText: ^
+    - label: ln
+      insertText: ln(
+    - label: "\u03C0"
+      insertText: "\u03C0"
+  TotalTime: 125
